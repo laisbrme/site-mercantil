@@ -1,0 +1,15 @@
+{
+  "name": "mercantil-corte-e-dobra",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "nodemailer": "10.6.6"
+  }
+}
